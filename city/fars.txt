@@ -1,0 +1,17 @@
+<option>شیراز</option>
+<option>مرودشت</option>
+<option>جهرم</option>
+<option>کازرون</option>
+<option>فسا</option>
+<option>لار</option>
+<option>داراب</option>
+<option>نی‌ریز</option>
+<option>فیروزآباد</option>
+<option>آباده</option>
+<option>اقلید</option>
+<option>سپیدان</option>
+<option>لامرد</option>
+<option>مهر</option>
+<option>خنج</option>
+<option>گراش</option>
+<option>زرین‌دشت</option>

@@ -1,0 +1,16 @@
+<option>ساری</option>
+<option>بابل</option>
+<option>آمل</option>
+<option>قائم‌شهر</option>
+<option>نوشهر</option>
+<option>چالوس</option>
+<option>تنکابن</option>
+<option>بابلسر</option>
+<option>نور</option>
+<option>محمودآباد</option>
+<option>بهشهر</option>
+<option>نکا</option>
+<option>رامسر</option>
+<option>جویبار</option>
+<option>فریدونکنار</option>
+<option>گلوگاه</option>

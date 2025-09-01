@@ -1,0 +1,16 @@
+<option>اصفهان</option>
+<option>کاشان</option>
+<option>خمینی‌شهر</option>
+<option>شاهین‌شهر</option>
+<option>نجف‌آباد</option>
+<option>فلاورجان</option>
+<option>نطنز</option>
+<option>لنجان</option>
+<option>آران و بیدگل</option>
+<option>گلپایگان</option>
+<option>خوانسار</option>
+<option>مبارکه</option>
+<option>دهاقان</option>
+<option>سمیرم</option>
+<option>فریدون‌شهر</option>
+<option>چادگان</option>
