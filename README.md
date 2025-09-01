@@ -1,10 +1,11 @@
 # Dynamic City Selector with AJAX
-
 This project demonstrates a **dynamic dropdown menu** that allows users to select a province (استان) and then choose a city (شهر) from that province. The city options are loaded dynamically using AJAX, providing a seamless user experience.
 
-## Live Demo
+<img width="712" height="578" alt="Image" src="https://github.com/user-attachments/assets/e1679813-8d21-4114-ac27-9552cb3c5435" />
 
-Experience the functionality here: [https://hoseinmohammadi-dev.github.io/Datalist-Ajax/](https://hoseinmohammadi-dev.github.io/Datalist-Ajax/)
+
+## Live Demo
+[Live Demo](https://hoseinmohammadi-dev.github.io/Datalist-Ajax/)
 
 ## Technologies Used
 
